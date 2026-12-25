@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-25 14:45 CET
-Mails in diesem Lauf: 11 gelesen, 9 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-25 15:45 CET
+Mails in diesem Lauf: 14 gelesen, 12 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -63,7 +63,21 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (3)
+## Tiefbauamt Graubünden – Strassenzustand (6)
+
+### 2026-12-25 15:29 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> Lukmanierstrasse:
+> Schneebedeckt zwischen Abzw. Fuorns und Campra (TI).
+
+### 2026-12-25 14:51 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> N29 Julierstrasse:
+> Schneebedeckt zwischen Mulegns und Silvaplana.
 
 ### 2026-12-25 13:54 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
@@ -87,4 +101,11 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 > Schneekettenobligatorium zwischen Churwalden und Valbella. 4x4 Fahrzeuge ausgenommen.
 > Schneebedeckt zwischen Malix und Churwalden.
 > Schneebedeckt zwischen Valbella und Tiefencastel.
+
+### 2026-11-26 10:33 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> Oberalpstrasse:
+> Wintersperre zwischen Tschamut und Kantonsgrenze GR/UR Oberalppass.
 
