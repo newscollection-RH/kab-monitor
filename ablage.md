@@ -1,0 +1,76 @@
+# Amtliche Meldungen – Ablage für automatische Auswertung
+
+Skript zuletzt gelaufen: 2026-12-25 09:56 CET
+Mails in diesem Lauf: 8 gelesen, 7 zugeordnet, 1 nicht zugeordnet
+Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
+
+## Kantonsamtsblatt Graubünden (Such-Abos) (2)
+
+### 2026-12-24 – BAB-Publikationen vom 24.12.2026
+- Abo: Laax
+- eKAB-Nr.: 00.167.517
+- Stelle: Amt für Raumentwicklung Graubünden
+- Rubrik: Kantonale amtliche Publikationen / Bauten und Anlagen ausserhalb der Bauzonen
+- Link: https://www.kantonsamtsblatt.gr.ch/ekab/00.167.517/publikation/
+- Erfasst: 2026-12-25
+
+> Publikation von Baugesuchen für Bauten und Anlagen ausserhalb der Bauzonen (BAB) mit/ohne Umweltverträglichkeitsprüfung resp. mit allfälligen Gesuchen für Zusatzbewilligungen gestützt auf Art. 45 der kantonalen Raumplanungsverordnung (KRVO). | Fideris | Ladina und Beat Niggli; 2'775'660/1'198'799; Dauerwohnbaute (Teilabbruch und Wiederaufbau), Parz. 198, Pederis; Landwirtschaftszone | Grüsch | Erb
+
+### 2026-12-24 – Mutation Bergün Filisur Tourismus AG, Bergün Filisur
+- Abo: Laax
+- eKAB-Nr.: 00.167.565
+- Stelle: Eidgenössisches Amt für das Handelsregister
+- Rubrik: Handelsregister / Mutationen
+- Link: https://www.kantonsamtsblatt.gr.ch/ekab/00.167.565/publikation/
+- Erfasst: 2026-12-25
+
+> Bergün Filisur Tourismus AG, in Bergün Filisur, CHE-103.374.733, Aktiengesellschaft (SHAB Nr. 201 vom 17.10.2025, Publ. 1006461113). Ausgeschiedene Personen und erloschene Unterschriften: Josty, Niculin, von Scuol, in Albula/Alvra, Geschäftsführer, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Rohrer, Daniel, von Zürich, in Zürich, Präsident des Verwaltungsr
+
+## Gemeinde Flims (E-Newsletter) (5)
+
+### 2026-12-18 – Caumasee – Betretungsverbot der Eisfläche
+- Abo: Neuigkeiten - Mitteilungen aus der Gemeindeverwaltung
+- Link: https://www.gemeindeflims.ch/_rte/information/2704493
+- Erfasst: 2026-12-25
+
+> Mit der kalten Jahreszeit bilden sich wieder Eisschichten auf dem Caumasee. Doch Vorsicht: Nicht jede Eisfläche ist sicher, daher: Achtung Lebensgefahr!
+
+### 2026-12-18 – Wir feiern die Natur: Hier gilt Feuerwerksverbot
+- Abo: Neuigkeiten - Mitteilungen aus der Gemeindeverwaltung
+- Link: https://www.gemeindeflims.ch/_rte/information/3073540
+- Erfasst: 2026-12-25
+
+> Kein Abfeuern von Raketen und Knallkörpern auf dem Gemeindegebiet. Aus Rücksicht auf Mensch, Tier und Umwelt sowie zur Wahrung von Ruhe und Ordnung gilt auf dem gesamten Gemeindegebiet von Flims ein Feuerwerksverbot. Dieses gilt das ganze Jahr über, insbesondere auch an Silvester und Neujahr.
+
+### 2026-12-18 – Bekanntgabe Genehmigungsbeschluss Ortsplanung «Sicherung Beherbergungsbetriebe»
+- Abo: Amtliche Publikationen - Richtplanungen / Nutzungsplanungen
+- Link: https://www.gemeindeflims.ch/_rte/information/3083821
+- Erfasst: 2026-12-25
+
+> Die Regierung des Kantons Graubünden hat am 1. Dezember 2026 mit Beschluss Nr. 858/2026 in Anwendung von Art. 49 des Kantonalen Raumplanungsgesetzes (KRG) die von den Stimmberechtigten der Gemeinde Flims an der Urnenabstimmung vom 13. April 2025 beschlossene Teilrevision der Ortsplanung «Sicherung Beherbergungsbetriebe» mit Auflagen und Anweisungen genehmigt.
+
+### 2026-12-18 – Beschwerdeauflage Ortsplanung «Mobilfunkanlagen»
+- Abo: Amtliche Publikationen - Richtplanungen / Nutzungsplanungen
+- Link: https://www.gemeindeflims.ch/_rte/information/3083827
+- Erfasst: 2026-12-25
+
+> In Anwendung von Art. 48 Abs. 4 des kant. Raumplanungsgesetzes (KRG) findet die Beschwerdeauflage für die von den Stimmberechtigten der Gemeinde Flims an der Urnenabstimmung vom 29. November 2026 beschlossenen Teilrevision der Ortsplanung statt.
+
+### 2026-12-11 – Baupublikation vom 11. Dezember 2026
+- Abo: Amtliche Publikationen - Baupublikationen
+- Link: https://www.gemeindeflims.ch/_rte/information/3074422
+- Erfasst: 2026-12-25
+
+> Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
+
+## Tiefbauamt Graubünden – Strassenzustand (1)
+
+### 2026-12-25 07:19 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> Julierstrasse:
+> Schneekettenobligatorium zwischen Churwalden und Valbella. 4x4 Fahrzeuge ausgenommen.
+> Schneebedeckt zwischen Malix und Churwalden.
+> Schneebedeckt zwischen Valbella und Tiefencastel.
+
