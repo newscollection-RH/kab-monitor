@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-25 13:45 CET
-Mails in diesem Lauf: 10 gelesen, 8 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-25 14:45 CET
+Mails in diesem Lauf: 11 gelesen, 9 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -63,7 +63,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (2)
+## Tiefbauamt Graubünden – Strassenzustand (3)
+
+### 2026-12-25 13:54 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> Julierstrasse:
+> Normal befahrbar zwischen Chur Kreisel Sommerau und Tiefencastel.
 
 ### 2026-12-25 11:06 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
