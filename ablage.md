@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-25 09:56 CET
-Mails in diesem Lauf: 8 gelesen, 7 zugeordnet, 1 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-25 11:45 CET
+Mails in diesem Lauf: 10 gelesen, 8 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -63,7 +63,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (1)
+## Tiefbauamt Graubünden – Strassenzustand (2)
+
+### 2026-12-25 11:06 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-25
+
+> N29 Julierstrasse:
+> Schneebedeckt zwischen Tiefencastel und Silvaplana. Schneekettenobligatorium aufgehoben.
 
 ### 2026-12-25 07:19 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
