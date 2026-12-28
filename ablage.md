@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-28 06:45 CET
-Mails in diesem Lauf: 20 gelesen, 18 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-28 07:45 CET
+Mails in diesem Lauf: 21 gelesen, 19 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -63,7 +63,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (12)
+## Tiefbauamt Graubünden – Strassenzustand (13)
+
+### 2026-12-28 07:36 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-28
+
+> Julierstrasse:
+> Schneebedeckt zwischen Churwalden und Valbella.
 
 ### 2026-12-28 03:57 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
