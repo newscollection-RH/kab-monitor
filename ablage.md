@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-28 23:45 CET
-Mails in diesem Lauf: 24 gelesen, 22 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-29 00:45 CET
+Mails in diesem Lauf: 25 gelesen, 23 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -26,7 +26,21 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Bergün Filisur Tourismus AG, in Bergün Filisur, CHE-103.374.733, Aktiengesellschaft (SHAB Nr. 201 vom 17.10.2025, Publ. 1006461113). Ausgeschiedene Personen und erloschene Unterschriften: Josty, Niculin, von Scuol, in Albula/Alvra, Geschäftsführer, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Rohrer, Daniel, von Zürich, in Zürich, Präsident des Verwaltungsr
 
-## Gemeinde Flims (E-Newsletter) (5)
+## Gemeinde Flims (E-Newsletter) (7)
+
+### 2026-12-29 – Private Videoüberwachung – Was ist erlaubt und wo liegen die Grenzen?
+- Abo: Neuigkeiten - Mitteilungen aus der Gemeindeverwaltung
+- Link: https://www.gemeindeflims.ch/_rte/information/3082537
+- Erfasst: 2026-12-29
+
+> Private Überwachungskameras werden immer häufiger eingesetzt, beispielsweise zum Schutz von Wohnhäusern, Grundstücken, Garagen oder Eingangsbereichen. Sie können zur Sicherheit beitragen. Gleichzeitig dürfen dadurch die Privatsphäre und die Persönlichkeitsrechte anderer Personen nicht verletzt werden
+
+### 2026-12-29 – Protokoll der Gemeindeversammlung vom 02. November 2026 - Genehmigung
+- Abo: Neuigkeiten - Mitteilungen aus der Gemeindeverwaltung
+- Link: https://www.gemeindeflims.ch/_rte/information/3073555
+- Erfasst: 2026-12-29
+
+> Das Protokoll der Gemeindeversammlung vom 02. November 2026 lag vom 20. November bis 21. Dezember 2026 zur Einsichtnahme am Schalter der Einwohnerdienste auf.
 
 ### 2026-12-18 – Caumasee – Betretungsverbot der Eisfläche
 - Abo: Neuigkeiten - Mitteilungen aus der Gemeindeverwaltung
