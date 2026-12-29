@@ -1,63 +1,60 @@
 # Abrufdienst Serv1
 
-Skript zuletzt gelaufen: 2026-12-28 08:30 UTC
+Skript zuletzt gelaufen: 2026-12-29 04:30 UTC
 
-Quellen: 11, erfolgreich: 9. Alle Zeiten UTC. Die Texte sind unbearbeitete Auszüge der jeweiligen Seite (ggf. gekürzt).
+Quellen: 11, erfolgreich: 11. Alle Zeiten UTC. Die Texte sind unbearbeitete Auszüge der jeweiligen Seite (ggf. gekürzt).
 
 ## flims-slf – SLF Lawinenbulletin Warnregion Flims (PDF)
 
 Adresse: https://aws.slf.ch/api/bulletin/document/regional/de/5124  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 2068 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 1871 Zeichen)
 
 ```text
 Warnregion: Flims
 Lawinengefahr
-Prognose bis: 28.12.2026, 17:00 / Nächstes Update: 28.12.2026, 17:00
-Mässig (2+)
+Prognose bis: 29.12.2026, 17:00 / Nächstes Update: 29.12.2026, 08:00
+Mässig (2=)
 Triebschnee
 N
 E
 S
 W 2000m
 Gefahrenstellen Gefahrenbeschrieb
-Mit teils starkem Wind wachsen die zuvor kleinen Triebschneeansammlungen etwas an. Die 
-frischen und älteren Triebschneeansammlungen können teils leicht ausgelöst werden. 
-Lawinen sind meist mittelgross.
+Die frischen und älteren Triebschneeansammlungen können teilweise von einzelnen 
+Wintersportlern ausgelöst werden. Lawinen sind meist mittelgross.
 Touren und Variantenabfahrten erfordern eine vorsichtige Routenwahl.
 Gefahrenstufen 1 gering 2 mässig 3 erheblich 4 gross 5 sehr gross
 Schneedecke
-Mit wenig Neuschnee entstanden vor allem in Kammlagen kleine Triebschneeansammlungen. Zudem sind oberhalb von 
-rund 2200 m oberflächennahe Schichten vor allem an Schattenhängen teils noch störanfällig.
-In tieferen Schichten der Altschneedecke können Personen nur noch sehr vereinzelt Brüche auslösen, vor allem an eher 
-schneearmen Stellen oder an Übergängen von wenig zu viel Schnee.
+Oberhalb von rund 2200 m gibt es nahe der Schneeoberfläche teils noch Schwachschichten, die ausgelöst werden 
+können. Sonst ist die Schneedecke meist gut verfestigt. Auslösungen tiefer in der Schneedecke sind kaum zu erwarten. 
 Einzelne Gleitschneelawinen sind weiterhin möglich.
 Wetter Rückblick
-25.12. 17:00 – 26.12. 17:00
-Schneefallgrenze: 1950 bis 2090 m
-Maximale Temperatur auf 2000 m: 7.1 °C
-Neuschnee auf 1500 m: Regen
-Neuschnee auf 2500 m: 0 cm
-Windgeschwindigkeit: 54 km/h
-Windrichtung: N
 26.12. 17:00 – 27.12. 17:00
 Schneefallgrenze: 990 bis 2050 m
 Maximale Temperatur auf 2000 m: 8.5 °C
 Neuschnee auf 1500 m: Schneeregen
-Neuschnee auf 2500 m: 2 cm
+Neuschnee auf 2500 m: 3 cm
 Windgeschwindigkeit: 58 km/h
 Windrichtung: NW
-Wetter Prognose
 27.12. 17:00 – 28.12. 17:00
-Schneefallgrenze: 750 bis 1700 m
-Maximale Temperatur auf 2000 m: 0.7 °C
+Schneefallgrenze: 840 bis 1690 m
+Maximale Temperatur auf 2000 m: 1.9 °C
 Neuschnee auf 1500 m: Schneeregen
 Neuschnee auf 2500 m: 5 cm
-Windgeschwindigkeit: 63 km/h
+Windgeschwindigkeit: 61 km/h
+Windrichtung: NW
+Wetter Prognose
+28.12. 17:00 – 29.12. 17:00
+Schneefallgrenze: 1230 bis 1490 m
+Maximale Temperatur auf 2000 m: 0.9 °C
+Neuschnee auf 1500 m: 0 cm
+Neuschnee auf 2500 m: 0 cm
+Windgeschwindigkeit: 47 km/h
 Windrichtung: NW
 Tendenz
-Die Gefahr von trockenen Lawinen ändert nicht wesentlich. Personen können Lawinen auslösen. Eine vorsichtige 
-Routenwahl ist nötig.
+Die Gefahr von trockenen Lawinen ändert nicht wesentlich. Personen können stellenweise Lawinen auslösen. Eine 
+vorsichtige Routenwahl ist empfohlen.
 Lawinenbulletin
 App
 Internet
@@ -79,8 +76,8 @@ SED (Erdbeben) / www.seismo.ethz.ch
 ## flims-pegel – BAFU Pegel Vorderrhein–Ilanz (Station 2033)
 
 Adresse: https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2033  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 8269 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 8270 Zeichen)
 
 ```text
 Vorderrhein - Ilanz
@@ -216,22 +213,22 @@ m ü.M.
 Temperatur
 °C
 Letzter Messwert
-28.12.2026 09:10
-22
-691.03
-3.2
+29.12.2026 05:20
+2.9
+690.56
+3.3
 Mittelwert 24h
-5.5
-690.63
-3.2
+4.8
+690.61
+3.4
 Maximum 24h
 22
 691.03
-3.5
+3.8
 Minimum 24h
 2.8
 690.56
-2.4
+3.1
 Gefahrenstufen
 Abfluss m³/s
 5
@@ -264,25 +261,25 @@ Monatliche Mittelwerte
 Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
-Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Verg
+Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Ver
 [… gekürzt …]
 ```
 
 ## flims-alertswiss – Alertswiss Datenfeed (alle Meldungen)
 
 Adresse: https://www.alert.swiss/content/alertswiss-internet/de/home/_jcr_content/polyalert.alertswiss_alerts.actual.json  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 6972 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 6973 Zeichen)
 
 ```text
-{"heartbeatAgeInMillis":412,"renderTime":"28.12.2026 09:29:56.197 +0100","alerts":[{"identifier":"POA-1230374063-4","sent":"Fr., 22.05.2026, 16:07","title":{"title":"Sperrzone Blatten"},"description":{"description":"Der Bergsturz am kleinen Nesthorn hat den grössten Teil des Dorfes Blatten zerstört. Die Gefahrensituation ist nach wie vor hoch. Instabilitäten am Berg oder ein Abbruch am oberen Birchgletscher bergen im Sommer und Winter erhebliche Risiken. Darum wurde die Sperrzone Blatten errichtet. Sie gilt für: <br/>Die ausgewiesenen Gefahrenbereiche mit dem See von Blatten, den gesamten Schuttkegel sowie die durch den Bergsturz beeinträchtigen Flächen gelegen auf den Gemeindegebieten von Blatten und Wiler.<br/>Die Gefahrensituation wird laufend beurteilt. <br/>Die Sperrzone wird Tag und Nacht überwacht. Zuwiderhandlungen werden mit einer Busse bestraft.\n\nIm betroffenen Gebiet muss mit weiteren Felsstürzen oder Erdrutschen gerechnet werden.\n\nDer Zugang zum Schuttkegel ist für nicht autorisierte Personen untersagt."},"nationWide":false,"banner":false,"instructions":[{"text":"Der Zutritt in die Sperrzone ist verboten."},{"text":"Respektieren Sie die Absperrungen."},{"text":"Befolgen Sie die Anweisungen der Behörden."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Gemeinde Blatten <a href=\"tel:027 939 12 05\">027 939 12 05</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Fr., 22.05.2026, 16:07","areas":[{"description":{"description":"Lötschental: Blatten, Wiler"},"polygons":[{"coordinates":[["46.42452","7.82531"],["46.42097","7.81351"],["46.42183","7.81144"],["46.41822","7.80425"],["46.41161","7.79893"],["46.40769","7.79403"],["46.40603","7.80291"],["46.40033","7.81236"],["46.39459","7.82070"],["46.39078","7.82972"],["46.39000","7.83973"],["46.39168","7.84477"],["46.39268","7.84996"],["46.39630","7.84842"],["46.40035","7.85093"],["46.40199","7.84975"],["46.40808","7.84568"],["46.41281","7.84408"],["46.41430","7.83960"],["46.41692","7.84220"],["46.41910","7.84008"],["46.42146","7.83736"],["46.42414","7.82927"],["46.42452","7.82531"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1230374063-4,2026-05-22T16:07:09+02:00"},{"identifier":"POA-1234254561-2","gtransOrigin":"de-x-mtfrom-fr","sent":"Mi., 18.06.2025, 10:37","title":{"title":"Val de Bagnes, Murgänge","titleOrigin":"Val de Bagnes, laves torrentielles"},"description":{"description":"Der Zugang zum betroffenen Gebiet, zur Baustelle und zum Bach Fregnoley und zur Dranse ist aus Sicherheitsgründen für die Öffentlichkeit verboten. Die Murgang-Gefahr bleibt bestehen, und die hohe Bautätigkeit stellt auch für die Bevölkerung eine Gefahr dar (blaue Absperrungen).\n\nIm betroffenen Gebiet ist es zu einem Felssturz / Erdrutsch gekommen.\n\nIm betroffenen Gebiet muss mit einem Felssturz / Erdrutsch gerechnet werden.","descriptionOrigin":"L’accès à la zone touchée, au chantier et aux abords du Torrent du Fregnoley et de la Dranse est interdit au public pour des raisons de sécurité. En effet, le danger de laves torrentielles subsiste et la forte activité des travaux est également une source de danger pour les personnes (délimité en bleu).\n\nUn éboulement / glissement de terrain a eu lieu dans la région concernée.\n\nUn éboulement / glissement de terrain est possible dans la région concernée."},"nationWide":false,"banner":false,"instructions":[{"text":"Folgen Sie den Hinweisschildern und den Anweisungen des Sicherheitspersonals. Begeben Sie sich nicht in die Nähe des Bachs und der Dranse.","textOrigin":"Respectez la signalisation mise en place et les consignes des agents de sécurité."},{"text":"Begeben Sie sich nicht in die Nähe des Bachs oder der Dranse.","textOrigin":"N’allez pas aux abords du torrent et de la Dranse."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>","contactOrigin":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Mi., 18.06.2025, 10:37","areas":[{"description":{"description":"Val de Bagnes, Sektor Fregnoley, Epenays","descriptionGtransOrigin":"Val de Bagnes, secteur du Fregnoley, Epenays"},"polygons":[{"coordinates":[["46.05991","7.25904"],["46.05985","7.25842"],["46.05867","7.25744"],["46.05784","7.25734"],["46.05697","7.25609"],["46.05623","7.25517"],["46.05584","7.25323"],["46.05475","7.25315"],["46.05447","7.25329"],["46.05417","7.25301"],["46.05419","7.25241"],["46.05418","7.25156"],["46.05445","7.24896"],["46.05518","7.24691"],["46.05591","7.24620"],["46.05600","7.24552"],["46.05513","7.24554"],["46.05467","7.24577"],["46.05399","7.24691"],["46.05351","7.24791"],["46.05327","7.24952"],["46.05335","7.25138"],["46.05353","7.25275"],["46.05372","7.25389"],["46.05381","7.25500"],["46.05480","7.25589"],["46.05607","7.25668"],["46.05682","7.25708"],["46.05734","7.25755"],["46.05780","7.25804"],["46.05929","7.25876"],["46.05991","7.25904"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1234254561-2,2025-06-18T10:37:47+02:00"},{"identifier":"TEST-7579","sent":"Mo., 28.12.2026, 09:28","title":{"title":"*** Test Message *** This is a test of the Alertswiss system"},"description":{"description":""},"nationWide":false,"banner":false,"instructions":[{"text":"No measures necessary"}],"sender":"info@alertswiss.ch","links":[],"contact":{"contact":""},"event":"Cap Test Event","allClear":false,"severity":"unknown","testAlert":false,"technicalTestAlert":true,"publishDate":"Mo., 28.12.2026, 09:28","areas":[],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/testDefaultIcon.spoolimage.1792418350607/noresize/image.technischerTestAlert.svg","reference":"info@alertswiss.ch,TEST-7579,2026-12-28T09:28:34+01:00"}]}
+{"heartbeatAgeInMillis":1786,"renderTime":"29.12.2026 05:29:57.571 +0100","alerts":[{"identifier":"POA-1230374063-4","sent":"Fr., 22.05.2026, 16:07","title":{"title":"Sperrzone Blatten"},"description":{"description":"Der Bergsturz am kleinen Nesthorn hat den grössten Teil des Dorfes Blatten zerstört. Die Gefahrensituation ist nach wie vor hoch. Instabilitäten am Berg oder ein Abbruch am oberen Birchgletscher bergen im Sommer und Winter erhebliche Risiken. Darum wurde die Sperrzone Blatten errichtet. Sie gilt für: <br/>Die ausgewiesenen Gefahrenbereiche mit dem See von Blatten, den gesamten Schuttkegel sowie die durch den Bergsturz beeinträchtigen Flächen gelegen auf den Gemeindegebieten von Blatten und Wiler.<br/>Die Gefahrensituation wird laufend beurteilt. <br/>Die Sperrzone wird Tag und Nacht überwacht. Zuwiderhandlungen werden mit einer Busse bestraft.\n\nIm betroffenen Gebiet muss mit weiteren Felsstürzen oder Erdrutschen gerechnet werden.\n\nDer Zugang zum Schuttkegel ist für nicht autorisierte Personen untersagt."},"nationWide":false,"banner":false,"instructions":[{"text":"Der Zutritt in die Sperrzone ist verboten."},{"text":"Respektieren Sie die Absperrungen."},{"text":"Befolgen Sie die Anweisungen der Behörden."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Gemeinde Blatten <a href=\"tel:027 939 12 05\">027 939 12 05</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Fr., 22.05.2026, 16:07","areas":[{"description":{"description":"Lötschental: Blatten, Wiler"},"polygons":[{"coordinates":[["46.42452","7.82531"],["46.42097","7.81351"],["46.42183","7.81144"],["46.41822","7.80425"],["46.41161","7.79893"],["46.40769","7.79403"],["46.40603","7.80291"],["46.40033","7.81236"],["46.39459","7.82070"],["46.39078","7.82972"],["46.39000","7.83973"],["46.39168","7.84477"],["46.39268","7.84996"],["46.39630","7.84842"],["46.40035","7.85093"],["46.40199","7.84975"],["46.40808","7.84568"],["46.41281","7.84408"],["46.41430","7.83960"],["46.41692","7.84220"],["46.41910","7.84008"],["46.42146","7.83736"],["46.42414","7.82927"],["46.42452","7.82531"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1230374063-4,2026-05-22T16:07:09+02:00"},{"identifier":"POA-1234254561-2","gtransOrigin":"de-x-mtfrom-fr","sent":"Mi., 18.06.2025, 10:37","title":{"title":"Val de Bagnes, Murgänge","titleOrigin":"Val de Bagnes, laves torrentielles"},"description":{"description":"Der Zugang zum betroffenen Gebiet, zur Baustelle und zum Bach Fregnoley und zur Dranse ist aus Sicherheitsgründen für die Öffentlichkeit verboten. Die Murgang-Gefahr bleibt bestehen, und die hohe Bautätigkeit stellt auch für die Bevölkerung eine Gefahr dar (blaue Absperrungen).\n\nIm betroffenen Gebiet ist es zu einem Felssturz / Erdrutsch gekommen.\n\nIm betroffenen Gebiet muss mit einem Felssturz / Erdrutsch gerechnet werden.","descriptionOrigin":"L’accès à la zone touchée, au chantier et aux abords du Torrent du Fregnoley et de la Dranse est interdit au public pour des raisons de sécurité. En effet, le danger de laves torrentielles subsiste et la forte activité des travaux est également une source de danger pour les personnes (délimité en bleu).\n\nUn éboulement / glissement de terrain a eu lieu dans la région concernée.\n\nUn éboulement / glissement de terrain est possible dans la région concernée."},"nationWide":false,"banner":false,"instructions":[{"text":"Folgen Sie den Hinweisschildern und den Anweisungen des Sicherheitspersonals. Begeben Sie sich nicht in die Nähe des Bachs und der Dranse.","textOrigin":"Respectez la signalisation mise en place et les consignes des agents de sécurité."},{"text":"Begeben Sie sich nicht in die Nähe des Bachs oder der Dranse.","textOrigin":"N’allez pas aux abords du torrent et de la Dranse."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>","contactOrigin":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Mi., 18.06.2025, 10:37","areas":[{"description":{"description":"Val de Bagnes, Sektor Fregnoley, Epenays","descriptionGtransOrigin":"Val de Bagnes, secteur du Fregnoley, Epenays"},"polygons":[{"coordinates":[["46.05991","7.25904"],["46.05985","7.25842"],["46.05867","7.25744"],["46.05784","7.25734"],["46.05697","7.25609"],["46.05623","7.25517"],["46.05584","7.25323"],["46.05475","7.25315"],["46.05447","7.25329"],["46.05417","7.25301"],["46.05419","7.25241"],["46.05418","7.25156"],["46.05445","7.24896"],["46.05518","7.24691"],["46.05591","7.24620"],["46.05600","7.24552"],["46.05513","7.24554"],["46.05467","7.24577"],["46.05399","7.24691"],["46.05351","7.24791"],["46.05327","7.24952"],["46.05335","7.25138"],["46.05353","7.25275"],["46.05372","7.25389"],["46.05381","7.25500"],["46.05480","7.25589"],["46.05607","7.25668"],["46.05682","7.25708"],["46.05734","7.25755"],["46.05780","7.25804"],["46.05929","7.25876"],["46.05991","7.25904"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1234254561-2,2025-06-18T10:37:47+02:00"},{"identifier":"TEST-8059","sent":"Di., 29.12.2026, 05:28","title":{"title":"*** Test Message *** This is a test of the Alertswiss system"},"description":{"description":""},"nationWide":false,"banner":false,"instructions":[{"text":"No measures necessary"}],"sender":"info@alertswiss.ch","links":[],"contact":{"contact":""},"event":"Cap Test Event","allClear":false,"severity":"unknown","testAlert":false,"technicalTestAlert":true,"publishDate":"Di., 29.12.2026, 05:28","areas":[],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/testDefaultIcon.spoolimage.1792418350607/noresize/image.technischerTestAlert.svg","reference":"info@alertswiss.ch,TEST-8059,2026-12-29T05:28:46+01:00"}]}
 ```
 
 ## flims-bahn-chur – trainradar24 Abfahrten Chur
 
 Adresse: https://trainradar24.eu/de-ch/bahnhoefe/chur/  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 3705 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 3492 Zeichen)
 
 ```text
 Chur — SBB-Abfahrten, Verspätungen & Fahrplan | Trainradar24
@@ -297,110 +294,89 @@ Chur
 SBB und weitere Bahnen
 Chur — Abfahrten & Verspätungen
 Die nächsten Züge ab Chur mit Verspätungen in Echtzeit.
-Aktualisiert: 28. Dez. 2026, 08:11 UTC+01:00
+Aktualisiert: 29. Dez. 2026, 03:43 UTC+01:00
 Nächste Abfahrten — Chur
 Abfahrt Zug Ziel Gleis Status
-08:08
-abgefahren
-Rhätische Bahn
-1505
-Rhäzüns
-—
-pünktlich
-08:08
-abgefahren
-Schweizerische Bundesbahnen SBB
-562
+04:11
+Schweizerische Südostbahn (sob)
+2350
 Zürich HB
 —
-+1 min
-08:11
-abgefahren
-Schweizerische Südostbahn (sob)
-2362
-Bern
-—
 pünktlich
-08:17
+04:28
 Rhätische Bahn
-951
-Tirano
-—
-pünktlich
-08:23
-Rhätische Bahn
-1538
-Schiers
-—
-pünktlich
-08:25
-Rhätische Bahn
-1723
-Ilanz
-—
-pünktlich
-08:28
-Rhätische Bahn
-1123
+1535
 Thusis
 —
 pünktlich
-08:31
+04:43
+Rhätische Bahn
+1707
+Ilanz
+—
+—
+04:52
+Rhätische Bahn
+1570
+Landquart
+—
+pünktlich
+04:59
+Rhätische Bahn
+1409
+Arosa
+—
+—
+04:59
+Rhätische Bahn
+1573
+Thusis
+—
+—
+05:01
 THURBO
-12230
+12216
 Sargans
 —
 pünktlich
-08:37
+05:02
 Rhätische Bahn
-1423
-Arosa
+1709
+Ilanz
 —
-pünktlich
-08:38
+—
+05:08
 Schweizerische Bundesbahnen SBB
-108
-Basel Bad Bf
+556
+Basel SBB
 —
 +1 min
-08:38
+05:09
 Rhätische Bahn
-1541
-Thusis
-—
-—
-08:38
-SBB
-ICE
-Basel Sbb
-—
-—
-08:42
-Schweizerische Südostbahn (sob)
-2212
-St. Gallen
+1109
+St. Moritz
 —
 pünktlich
-08:53
-Rhätische Bahn
-1506
-Schiers
+05:11
+Schweizerische Bundesbahnen SBB
+2356
+Bern
 —
-—
-08:55
+pünktlich
+05:21
 Rhätische Bahn
-1725
-Disentis/Mustér
+1572
+Davos Platz
 —
 pünktlich
 Fahrplan- und Echtzeitdaten: opentransportdata.swiss.
 Züge live auf der Karte verfolgen
 Live-Zugkarte und Verspätungen an jedem Bahnhof — kostenlos.
 © GoodRJ · CC BY-SA 3.0 · Wikimedia Commons
-Die Tafel zeigt die nächsten 48 Abfahrten ab Chur in Richtung 14 verschiedener Ziele — darunter Schiers, Disentis/Mustér und St. Moritz. Die Zeiten stammen aus dem Fahrplan des Betreibers und stimmen daher mit den Anzeigen im Bahnhof überein.
+Die Tafel zeigt die nächsten 26 Abfahrten ab Chur in Richtung 12 verschiedener Ziele — darunter Zürich HB, Thusis und Ilanz. Die Zeiten stammen aus dem Fahrplan des Betreibers und stimmen daher mit den Anzeigen im Bahnhof überein.
 Wohin Züge von diesem Bahnhof fahren
 Direkte Ziele ab Chur in der aktuellen Abfahrtstafel:
-Schiers Disentis/Mustér St. Moritz Sargans Arosa Rhäzüns Zürich HB Bern Tirano Ilanz Thusis Basel Bad Bf Basel Sbb St. Gallen
+Zürich HB Thusis Ilanz Landquart Arosa Sargans Basel SBB St. Moritz Bern Davos Platz St. Gallen Disentis/Mustér
 Über diese Seite
 Die Abfahrten für Chur stammen aus opentransportdata.swiss. Die Tafel übernimmt die vom Betreiber gemeldete Verspätung: Ein als pünktlich markierter Zug war es am letzten Meldepunkt, nicht zwingend auf der restlichen Strecke. Die App zeigt dieselben Züge auf einer Live-Karte in Bewegung — das kann eine statische Seite nicht leisten.
 Die Seite selbst wird etwa halbstündlich neu gebaut; öffne sie erneut, statt dich auf einen seit dem Morgen offenen Tab zu verlassen.
@@ -426,7 +402,7 @@ About & contact
 ## siegburg-warnung-rsk – warnung.bund.de Dashboard Rhein-Sieg-Kreis
 
 Adresse: https://warnung.bund.de/api31/dashboard/053820000000.json  
-Abgerufen: 2026-12-28 08:30 UTC  
+Abgerufen: 2026-12-29 04:30 UTC  
 Status: OK (HTTP 200, 2 Zeichen)
 
 ```text
@@ -436,7 +412,7 @@ Status: OK (HTTP 200, 2 Zeichen)
 ## siegburg-warnung-bonn – warnung.bund.de Dashboard Bonn
 
 Adresse: https://warnung.bund.de/api31/dashboard/053140000000.json  
-Abgerufen: 2026-12-28 08:30 UTC  
+Abgerufen: 2026-12-29 04:30 UTC  
 Status: OK (HTTP 200, 2 Zeichen)
 
 ```text
@@ -446,44 +422,60 @@ Status: OK (HTTP 200, 2 Zeichen)
 ## cgn-metar – METAR Köln/Bonn EDDK (letzte 3 h)
 
 Adresse: https://aviationweather.gov/api/data/metar?ids=EDDK&format=raw&hours=3  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: NICHT ABGERUFEN – robots.txt nicht abrufbar (HTTP 502)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 394 Zeichen)
+
+```text
+METAR EDDK 290420Z AUTO 21005KT 180V260 9999 BKN044 08/04 Q1020 NOSIG
+METAR EDDK 290350Z AUTO 23008KT 9999 OVC044 08/04 Q1020 NOSIG
+METAR EDDK 290320Z AUTO 24007KT 210V270 9999 OVC045 08/04 Q1020 NOSIG
+METAR EDDK 290250Z AUTO VRB08KT 9999 OVC044 08/04 Q1021 NOSIG
+METAR EDDK 290220Z AUTO 25008KT 9999 OVC045 07/04 Q1021 NOSIG
+METAR EDDK 290150Z AUTO 25008KT 9999 FEW034 BKN045 07/04 Q1021 NOSIG
+```
 
 ## cgn-taf – TAF Köln/Bonn EDDK
 
 Adresse: https://aviationweather.gov/api/data/taf?ids=EDDK&format=raw  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: NICHT ABGERUFEN – robots.txt nicht abrufbar (HTTP 502)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 106 Zeichen)
+
+```text
+TAF EDDK 282300Z 2900/3006 25008KT 9999 BKN030 
+  BECMG 2917/2920 19009KT 
+  PROB30 
+  TEMPO 2922/2924 RA
+```
 
 ## noaa-skalen – NOAA SWPC Skalen G/S/R
 
 Adresse: https://services.swpc.noaa.gov/products/noaa-scales.json  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 967 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 970 Zeichen)
 
 ```text
-{"0":{"DateStamp":"2026-12-28","TimeStamp":"08:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}},"1":{"DateStamp":"2026-12-28","TimeStamp":"08:28:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"2":{"DateStamp":"2026-12-29","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"3":{"DateStamp":"2026-12-30","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"-1":{"DateStamp":"2026-12-27","TimeStamp":"08:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}}}
+{"0":{"DateStamp":"2026-12-29","TimeStamp":"04:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}},"1":{"DateStamp":"2026-12-29","TimeStamp":"04:28:00","R":{"Scale":null,"Text":null,"MinorProb":"15","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"2":{"DateStamp":"2026-12-30","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"15","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"3":{"DateStamp":"2026-12-31","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"15","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"-1":{"DateStamp":"2026-12-28","TimeStamp":"04:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}}}
 ```
 
 ## noaa-kp – NOAA planetarer Kp-Index (letzte Werte)
 
 Adresse: https://services.swpc.noaa.gov/json/planetary_k_index_1m.json  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 27833 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 27762 Zeichen)
 
 ```text
 [… Anfang gekürzt …]
-_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:09:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:10:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:11:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:12:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:13:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:14:00","kp_index":1,"estimated_kp":0.67,"kp":"1M"},{"time_tag":"2026-12-28T08:15:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:16:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:17:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:18:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:19:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:20:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:21:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:22:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:23:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:24:00","kp_index":0,"estimated_kp":0.33,"kp":"0P"},{"time_tag":"2026-12-28T08:25:00","kp_index":0,"estimated_kp":0.0,"kp":"0Z"},{"time_tag":"2026-12-28T08:26:00","kp_index":0,"estimated_kp":0.0,"kp":"0Z"},{"time_tag":"2026-12-28T08:27:00","kp_index":0,"estimated_kp":0.0,"kp":"0Z"}]
+x":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:08:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:09:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:10:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:11:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:12:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:13:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:14:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:15:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:16:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:17:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:18:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:19:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:20:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:21:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:22:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:23:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:24:00","kp_index":3,"estimated_kp":3.0,"kp":"3Z"},{"time_tag":"2026-12-29T04:25:00","kp_index":3,"estimated_kp":2.67,"kp":"3M"},{"time_tag":"2026-12-29T04:26:00","kp_index":3,"estimated_kp":2.67,"kp":"3M"}]
 ```
 
 ## flims-siri-sx – SIRI-SX ungeplante Ereignisse (PostAuto, RhB, Ortsbezug Flims-Chur-Ilanz)
 
 Adresse: https://api.opentransportdata.swiss/la/siri-sx-unplanned  
-Abgerufen: 2026-12-28 08:30 UTC  
-Status: OK (HTTP 200, 3539 Zeichen)
+Abgerufen: 2026-12-29 04:30 UTC  
+Status: OK (HTTP 200, 3011 Zeichen)
 
 ```text
-SIRI-SX ungeplant. Stand der Antwort (UTC): 2026-12-28T08:29:41.718813Z. Meldungen im Feed gesamt: 14. Ausgewaehlt (PostAuto, RhB oder Ortsbezug Flims/Chur/Ilanz): 5.
+SIRI-SX ungeplant. Stand der Antwort (UTC): 2026-12-29T04:29:53.822958Z. Meldungen im Feed gesamt: 8. Ausgewaehlt (PostAuto, RhB oder Ortsbezug Flims/Chur/Ilanz): 4.
 
 - Nummer: ch:1:sstid:100602:prod:6afac630b9d82106d0f3f2c7
   Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
@@ -536,17 +528,4 @@ SIRI-SX ungeplant. Stand der Antwort (UTC): 2026-12-28T08:29:41.718813Z. Meldung
   Grund: Grund: Naturereignis
   Grund: Grund ist ein Naturereignis
   Grund: Der Grund dafür ist ein Naturereignis.
-
-- Nummer: ch:1:sstid:100602:prod:6b3216c82ab79c06b94561fa
-  Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
-  Status: published, Ursache: vehicleFailure, Prioritaet: 3
-  Gueltig: 2026-12-28T08:51:00+01:00 bis 2026-12-28T09:39:00+01:00
-  Linien: 636
-  Halte: 
-  Titel: Unregelmässiger Betrieb Linie 636
-  Titel: Unregelmässiger Betrieb Linie 636 [Bus]
-  Titel: Unregelmässiger Busverkehr der Linie 636.
-  Grund: Grund: Fahrzeugstörung
-  Grund: Grund ist eine Fahrzeugstörung
-  Grund: Der Grund dafür ist eine Fahrzeugstörung.
 ```
