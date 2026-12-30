@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-30 09:45 CET
-Mails in diesem Lauf: 28 gelesen, 26 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-30 10:45 CET
+Mails in diesem Lauf: 29 gelesen, 27 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -77,7 +77,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (18)
+## Tiefbauamt Graubünden – Strassenzustand (19)
+
+### 2026-12-30 10:33 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-30
+
+> Lukmanierstrasse:
+> Schneebedeckt zwischen Curaglia und Campra (TI).
 
 ### 2026-12-29 13:59 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
