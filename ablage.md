@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-31 16:45 CET
-Mails in diesem Lauf: 45 gelesen, 43 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-31 17:45 CET
+Mails in diesem Lauf: 46 gelesen, 44 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (34)
+## Tiefbauamt Graubünden – Strassenzustand (35)
+
+### 2026-12-31 17:22 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> Julierstrasse:
+> Schneebedeckt zwischen Malix und Lantsch/Lenz. Schneekettenobligatorium aufgehoben.
 
 ### 2026-12-31 16:28 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
