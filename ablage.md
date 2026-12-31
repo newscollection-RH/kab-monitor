@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-31 04:45 CET
-Mails in diesem Lauf: 31 gelesen, 29 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-31 05:45 CET
+Mails in diesem Lauf: 33 gelesen, 31 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (2)
@@ -77,7 +77,21 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (21)
+## Tiefbauamt Graubünden – Strassenzustand (23)
+
+### 2026-12-31 05:33 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> Nationalstrasse N13:
+> Schneebedeckt zwischen Einfahrt Mesocco Süd und Ausfahrt San Bernardino.
+
+### 2026-12-31 04:53 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> N13 Schwerverkehr:
+> Anhängerverbot > 3.5t, 4x4 ausgenommen.
 
 ### 2026-12-30 22:50 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
