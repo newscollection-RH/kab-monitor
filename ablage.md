@@ -1,10 +1,20 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-31 06:45 CET
-Mails in diesem Lauf: 33 gelesen, 31 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-31 07:45 CET
+Mails in diesem Lauf: 34 gelesen, 32 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
-## Kantonsamtsblatt Graubünden (Such-Abos) (2)
+## Kantonsamtsblatt Graubünden (Such-Abos) (3)
+
+### 2026-12-31 – Löschung Bodmer Cons, Laax
+- Abo: Laax
+- eKAB-Nr.: 00.167.881
+- Stelle: Eidgenössisches Amt für das Handelsregister
+- Rubrik: Handelsregister / Löschungen
+- Link: https://www.kantonsamtsblatt.gr.ch/ekab/00.167.881/publikation/
+- Erfasst: 2026-12-31
+
+> Bodmer Cons, in Laax, CHE-251.357.270, Einzelunternehmen (SHAB Nr. 36 vom 23.02.2026, Publ. 1006577113). Das Einzelunternehmen ist infolge Geschäftsaufgabe erloschen.
 
 ### 2026-12-24 – BAB-Publikationen vom 24.12.2026
 - Abo: Laax
