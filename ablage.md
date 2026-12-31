@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2026-12-31 14:45 CET
-Mails in diesem Lauf: 40 gelesen, 38 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2026-12-31 15:45 CET
+Mails in diesem Lauf: 43 gelesen, 41 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,30 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (29)
+## Tiefbauamt Graubünden – Strassenzustand (32)
+
+### 2026-12-31 15:14 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> Schanfiggerstrasse:
+> Schneekettenobligatorium zwischen Langwies und Arosa. 4x4 Fahrzeuge ausgenommen.
+> Schneebedeckt zwischen St. Peter und Langwies.
+
+### 2026-12-31 14:59 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> Julierstrasse:
+> Schneekettenobligatorium zwischen Churwalden und Lenzerheide. 4x4 Fahrzeuge ausgenommen.
+> Schneebedeckt zwischen Lenzerheide und Lantsch/Lenz.
+
+### 2026-12-31 14:47 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2026-12-31
+
+> Julierstrasse:
+> Schneebedeckt zwischen Churwalden und Lantsch/Lenz.
 
 ### 2026-12-31 14:31 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
