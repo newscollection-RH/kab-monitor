@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-01 02:45 CET
-Mails in diesem Lauf: 47 gelesen, 45 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-01 03:45 CET
+Mails in diesem Lauf: 48 gelesen, 46 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (36)
+## Tiefbauamt Graubünden – Strassenzustand (37)
+
+### 2027-01-01 03:27 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> N29 Julierstrasse:
+> Schneebedeckt zwischen Mulegns und Silvaplana.
 
 ### 2026-12-31 18:09 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
