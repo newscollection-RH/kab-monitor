@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-01 06:45 CET
-Mails in diesem Lauf: 52 gelesen, 50 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-01 07:45 CET
+Mails in diesem Lauf: 55 gelesen, 53 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,28 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (41)
+## Tiefbauamt Graubünden – Strassenzustand (44)
+
+### 2027-01-01 07:22 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Oberalpstrasse:
+> Schneebedeckt zwischen Disentis//Mustér und Tschamut.
+
+### 2027-01-01 07:09 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Julierstrasse:
+> Normal befahrbar zwischen Chur Kreisel Sommerau und Tiefencastel.
+
+### 2027-01-01 06:53 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Nationalstrasse N28:
+> Schneebedeckt zwischen Pagrüeg und Anschluss Vereina.
 
 ### 2027-01-01 06:11 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
