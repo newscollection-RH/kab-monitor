@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-01 10:45 CET
-Mails in diesem Lauf: 57 gelesen, 55 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-01 11:45 CET
+Mails in diesem Lauf: 58 gelesen, 56 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (46)
+## Tiefbauamt Graubünden – Strassenzustand (47)
+
+### 2027-01-01 11:41 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Schanfiggerstrasse:
+> Schneebedeckt zwischen Langwies und Arosa. Schneekettenobligatorium aufgehoben.
 
 ### 2027-01-01 10:25 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
