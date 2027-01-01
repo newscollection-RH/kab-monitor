@@ -1,41 +1,35 @@
 # Abrufdienst Serv1
 
-Skript zuletzt gelaufen: 2026-12-31 08:30 UTC
+Skript zuletzt gelaufen: 2027-01-01 04:30 UTC
 
 Quellen: 11, erfolgreich: 11. Alle Zeiten UTC. Die Texte sind unbearbeitete Auszüge der jeweiligen Seite (ggf. gekürzt).
 
 ## flims-slf – SLF Lawinenbulletin Warnregion Flims (PDF)
 
 Adresse: https://aws.slf.ch/api/bulletin/document/regional/de/5124  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 1740 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 1867 Zeichen)
 
 ```text
 Warnregion: Flims
 Lawinengefahr
-Prognose bis: 31.12.2026, 17:00 / Nächstes Update: 31.12.2026, 17:00
-Mässig (2+)
+Prognose bis: 1.1.2027, 17:00 / Nächstes Update: 1.1.2027, 08:00
+Erheblich (3-)
 Triebschnee
 N
 E
 S
-W 2000m
+W 1800m
 Gefahrenstellen Gefahrenbeschrieb
-Mit teils starkem Wind entstehen Triebschneeansammlungen. Lawinen können stellenweise 
-leicht ausgelöst werden und mittlere Grösse erreichen.
-Touren und Variantenabfahrten erfordern eine vorsichtige Routenwahl.
+Mit Neuschnee und starkem bis stürmischem Westwind entstehen verbreitet störanfällige 
+Triebschneeansammlungen. Lawinen können leicht ausgelöst werden und mittlere Grösse 
+erreichen.
+Touren und Variantenabfahrten erfordern Erfahrung in der Beurteilung der Lawinengefahr.
 Gefahrenstufen 1 gering 2 mässig 3 erheblich 4 gross 5 sehr gross
 Schneedecke
-Neu- und Triebschnee werden auf eine meist gut verfestigte Schneedecke abgelagert. Lawinenauslösungen tiefer in der 
-Schneedecke sind kaum zu erwarten.
+Neu- und Triebschnee liegen auf einer meist gut verfestigten Schneedecke. Lawinenauslösungen tiefer in der Schneedecke 
+sind kaum zu erwarten.
 Wetter Rückblick
-28.12. 17:00 – 29.12. 17:00
-Schneefallgrenze: 1090 bis 1470 m
-Maximale Temperatur auf 2000 m: 1.8 °C
-Neuschnee auf 1500 m: 0 cm
-Neuschnee auf 2500 m: 0 cm
-Windgeschwindigkeit: 47 km/h
-Windrichtung: NW
 29.12. 17:00 – 30.12. 17:00
 Schneefallgrenze: 830 bis 1430 m
 Maximale Temperatur auf 2000 m: 2.2 °C
@@ -43,17 +37,24 @@ Neuschnee auf 1500 m: 0 cm
 Neuschnee auf 2500 m: 0 cm
 Windgeschwindigkeit: 26 km/h
 Windrichtung: NW
-Wetter Prognose
 30.12. 17:00 – 31.12. 17:00
-Schneefallgrenze: 740 bis 1440 m
+Schneefallgrenze: Unter 620 m bis 1440 m
 Maximale Temperatur auf 2000 m: 0.3 °C
-Neuschnee auf 1500 m: 1 cm
-Neuschnee auf 2500 m: 6 cm
+Neuschnee auf 1500 m: 2 cm
+Neuschnee auf 2500 m: 7 cm
 Windgeschwindigkeit: 45 km/h
 Windrichtung: W
+Wetter Prognose
+31.12. 17:00 – 01.01. 17:00
+Schneefallgrenze: Unter 620 m
+Maximale Temperatur auf 2000 m: -6.1 °C
+Neuschnee auf 1500 m: 3 cm
+Neuschnee auf 2500 m: 13 cm
+Windgeschwindigkeit: 60 km/h
+Windrichtung: SW
 Tendenz
-Die Gefahr von trockenen Lawinen steigt leicht an. Einzelne Wintersportler können Lawinen auslösen. Touren erfordern 
-Erfahrung in der Beurteilung der Lawinengefahr.
+Die Gefahr von trockenen Lawinen steigt an. Schon einzelne Wintersportler können an vielen Orten Lawinen auslösen, 
+auch gefährlich grosse. Spontane Lawinen sind möglich. Für Touren und Variantenabfahrten sind die Verhältnisse kritisch.
 Lawinenbulletin
 App
 Internet
@@ -75,8 +76,8 @@ SED (Erdbeben) / www.seismo.ethz.ch
 ## flims-pegel – BAFU Pegel Vorderrhein–Ilanz (Station 2033)
 
 Adresse: https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2033  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 8269 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 8267 Zeichen)
 
 ```text
 Vorderrhein - Ilanz
@@ -212,22 +213,22 @@ m ü.M.
 Temperatur
 °C
 Letzter Messwert
-31.12.2026 09:20
-18
-690.96
-2.8
-Mittelwert 24h
-6.1
-690.65
-2.3
-Maximum 24h
-25
-691.07
-3.0
-Minimum 24h
+01.01.2027 05:20
 2.7
 690.56
-1.5
+2.4
+Mittelwert 24h
+5.2
+690.63
+3.0
+Maximum 24h
+24
+691.06
+3.9
+Minimum 24h
+2.7
+690.55
+2.3
 Gefahrenstufen
 Abfluss m³/s
 5
@@ -247,11 +248,11 @@ Temperatur
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
-Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025
+Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025 Vergleichsjahr: 2026
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
-Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025
+Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025 Vergleichsjahr: 2026
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
-Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025
+Vergleichsjahr: 1987 Vergleichsjahr: 1999 Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Vergleichsjahr: 2024 Vergleichsjahr: 2025 Vergleichsjahr: 2026
 40 Tage
 Vorhersage
 Nachbarstationen
@@ -260,25 +261,26 @@ Monatliche Mittelwerte
 Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
 40 Tage Vorhersage Nachbarstationen Jahresverlauf Monatliche Mittelwerte Dauerkurve
-Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2016 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Verg
+Vergleichsjahr: 2003 Vergleichsjahr: 2005 Vergleichsjahr: 2007 Vergleichsjahr: 2017 Vergleichsjahr: 2018 Vergleichsjahr: 2019 Vergleichsjahr: 2020 Vergleichsjahr: 2021 Vergleichsjahr: 2022 Vergleichsjahr: 2023 Ver
 [… gekürzt …]
 ```
 
 ## flims-alertswiss – Alertswiss Datenfeed (alle Meldungen)
 
 Adresse: https://www.alert.swiss/content/alertswiss-internet/de/home/_jcr_content/polyalert.alertswiss_alerts.actual.json  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 6973 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 97375 Zeichen)
 
 ```text
-{"heartbeatAgeInMillis":4429,"renderTime":"31.12.2026 09:30:00.212 +0100","alerts":[{"identifier":"POA-1230374063-4","sent":"Fr., 22.05.2026, 16:07","title":{"title":"Sperrzone Blatten"},"description":{"description":"Der Bergsturz am kleinen Nesthorn hat den grössten Teil des Dorfes Blatten zerstört. Die Gefahrensituation ist nach wie vor hoch. Instabilitäten am Berg oder ein Abbruch am oberen Birchgletscher bergen im Sommer und Winter erhebliche Risiken. Darum wurde die Sperrzone Blatten errichtet. Sie gilt für: <br/>Die ausgewiesenen Gefahrenbereiche mit dem See von Blatten, den gesamten Schuttkegel sowie die durch den Bergsturz beeinträchtigen Flächen gelegen auf den Gemeindegebieten von Blatten und Wiler.<br/>Die Gefahrensituation wird laufend beurteilt. <br/>Die Sperrzone wird Tag und Nacht überwacht. Zuwiderhandlungen werden mit einer Busse bestraft.\n\nIm betroffenen Gebiet muss mit weiteren Felsstürzen oder Erdrutschen gerechnet werden.\n\nDer Zugang zum Schuttkegel ist für nicht autorisierte Personen untersagt."},"nationWide":false,"banner":false,"instructions":[{"text":"Der Zutritt in die Sperrzone ist verboten."},{"text":"Respektieren Sie die Absperrungen."},{"text":"Befolgen Sie die Anweisungen der Behörden."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Gemeinde Blatten <a href=\"tel:027 939 12 05\">027 939 12 05</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Fr., 22.05.2026, 16:07","areas":[{"description":{"description":"Lötschental: Blatten, Wiler"},"polygons":[{"coordinates":[["46.42452","7.82531"],["46.42097","7.81351"],["46.42183","7.81144"],["46.41822","7.80425"],["46.41161","7.79893"],["46.40769","7.79403"],["46.40603","7.80291"],["46.40033","7.81236"],["46.39459","7.82070"],["46.39078","7.82972"],["46.39000","7.83973"],["46.39168","7.84477"],["46.39268","7.84996"],["46.39630","7.84842"],["46.40035","7.85093"],["46.40199","7.84975"],["46.40808","7.84568"],["46.41281","7.84408"],["46.41430","7.83960"],["46.41692","7.84220"],["46.41910","7.84008"],["46.42146","7.83736"],["46.42414","7.82927"],["46.42452","7.82531"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1230374063-4,2026-05-22T16:07:09+02:00"},{"identifier":"POA-1234254561-2","gtransOrigin":"de-x-mtfrom-fr","sent":"Mi., 18.06.2025, 10:37","title":{"title":"Val de Bagnes, Murgänge","titleOrigin":"Val de Bagnes, laves torrentielles"},"description":{"description":"Der Zugang zum betroffenen Gebiet, zur Baustelle und zum Bach Fregnoley und zur Dranse ist aus Sicherheitsgründen für die Öffentlichkeit verboten. Die Murgang-Gefahr bleibt bestehen, und die hohe Bautätigkeit stellt auch für die Bevölkerung eine Gefahr dar (blaue Absperrungen).\n\nIm betroffenen Gebiet ist es zu einem Felssturz / Erdrutsch gekommen.\n\nIm betroffenen Gebiet muss mit einem Felssturz / Erdrutsch gerechnet werden.","descriptionOrigin":"L’accès à la zone touchée, au chantier et aux abords du Torrent du Fregnoley et de la Dranse est interdit au public pour des raisons de sécurité. En effet, le danger de laves torrentielles subsiste et la forte activité des travaux est également une source de danger pour les personnes (délimité en bleu).\n\nUn éboulement / glissement de terrain a eu lieu dans la région concernée.\n\nUn éboulement / glissement de terrain est possible dans la région concernée."},"nationWide":false,"banner":false,"instructions":[{"text":"Folgen Sie den Hinweisschildern und den Anweisungen des Sicherheitspersonals. Begeben Sie sich nicht in die Nähe des Bachs und der Dranse.","textOrigin":"Respectez la signalisation mise en place et les consignes des agents de sécurité."},{"text":"Begeben Sie sich nicht in die Nähe des Bachs oder der Dranse.","textOrigin":"N’allez pas aux abords du torrent et de la Dranse."}],"sender":"info@alertswiss.ch","publisherName":"Kanton Wallis","link":"https://www.alert.swiss","links":[{"href":"https://www.alert.swiss","text":"www.alert.swiss"}],"contact":{"contact":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>","contactOrigin":"Etat-Major de Conduite Régional (EMCR) - Val de Bagnes: <a href=\"mailto:emcr@valdebagnes.ch\">emcr@valdebagnes.ch</a> - <a href=\"tel:027 775 35 45\">027 775 35 45</a>"},"event":"Fels- und Bergsturz, Erdrutsch","allClear":false,"severity":"minor","testAlert":false,"technicalTestAlert":false,"publishDate":"Mi., 18.06.2025, 10:37","areas":[{"description":{"description":"Val de Bagnes, Sektor Fregnoley, Epenays","descriptionGtransOrigin":"Val de Bagnes, secteur du Fregnoley, Epenays"},"polygons":[{"coordinates":[["46.05991","7.25904"],["46.05985","7.25842"],["46.05867","7.25744"],["46.05784","7.25734"],["46.05697","7.25609"],["46.05623","7.25517"],["46.05584","7.25323"],["46.05475","7.25315"],["46.05447","7.25329"],["46.05417","7.25301"],["46.05419","7.25241"],["46.05418","7.25156"],["46.05445","7.24896"],["46.05518","7.24691"],["46.05591","7.24620"],["46.05600","7.24552"],["46.05513","7.24554"],["46.05467","7.24577"],["46.05399","7.24691"],["46.05351","7.24791"],["46.05327","7.24952"],["46.05335","7.25138"],["46.05353","7.25275"],["46.05372","7.25389"],["46.05381","7.25500"],["46.05480","7.25589"],["46.05607","7.25668"],["46.05682","7.25708"],["46.05734","7.25755"],["46.05780","7.25804"],["46.05929","7.25876"],["46.05991","7.25904"]],"excludes":[]}],"circles":[],"regions":[{"region":"VS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/minorDefaultIcon.spoolimage.1792418350607/noresize/image.7300.svg","reference":"info@alertswiss.ch,POA-1234254561-2,2025-06-18T10:37:47+02:00"},{"identifier":"TEST-9307","sent":"Do., 31.12.2026, 09:29","title":{"title":"*** Test Message *** This is a test of the Alertswiss system"},"description":{"description":""},"nationWide":false,"banner":false,"instructions":[{"text":"No measures necessary"}],"sender":"info@alertswiss.ch","links":[],"contact":{"contact":""},"event":"Cap Test Event","allClear":false,"severity":"unknown","testAlert":false,"technicalTestAlert":true,"publishDate":"Do., 31.12.2026, 09:29","areas":[],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/testDefaultIcon.spoolimage.1792418350607/noresize/image.technischerTestAlert.svg","reference":"info@alertswiss.ch,TEST-9307,2026-12-31T09:29:19+01:00"}]}
+{"heartbeatAgeInMillis":4463,"renderTime":"01.01.2027 05:30:00.247 +0100","alerts":[{"identifier":"POA-1405046423-1","sent":"Do., 31.12.2026, 18:07","title":{"title":"Sturm der Gefahrenstufe 4"},"description":{"description":"Dauer: 1. Januar 2027 von 12 Uhr bis Mitternacht. Mögliche Auswirkungen:❘Umstürzen von Bäumen, Abbrechen von grösseren Ästen. Wegwehen von fest verankerten grossflächigen Gegenständen wie Zelten und Baugerüsten sowie von losen Gegenständen wie Gartenmöbel. Beschädigungen an Dächern und Gebäuden. Einschränkung des Strassen-, Schienen-, Wasser- und Luftverkehrs. Ausfälle der Stromversorgung und Telefonverbindungen durch umgestürzte Bäume.\""},"nationWide":false,"banner":false,"instructions":[{"text":"Gehen Sie nicht in den Wald."},{"text":"Meiden Sie offenes Gelände, Bäume, Türme, Masten und achten Sie auf herumfliegende Gegenstände.","imageUrl":"/content/alertswiss-internet/de/_jcr_content/i18nGeneral/pictograms/126_1531992371785/image.spoolimage.1531992371787/noresize/image.6332.gif"},{"text":"Suchen Sie Schutz in einem Gebäude.","imageUrl":"/content/alertswiss-internet/de/_jcr_content/i18nGeneral/pictograms/116_1531992209421/image.spoolimage.1531992209422/noresize/image.6301.gif"},{"text":"Sichern Sie bewegliche Gegenstände im Freien (z.B. Blumentöpfe, Gartenmöbel, Fahrräder).","imageUrl":"/content/alertswiss-internet/de/_jcr_content/i18nGeneral/pictograms/125_1531992355824/image.spoolimage.1531992355832/noresize/image.6331.gif"}],"sender":"info@alertswiss.ch","publisherName":"Kanton Basel-Stadt","link":"https://www.meteoschweiz.admin.ch","links":[{"href":"https://www.meteoschweiz.admin.ch","text":"Meteo Schweiz"}],"contact":{"contact":""},"event":"Sturm","allClear":false,"severity":"moderate","testAlert":false,"technicalTestAlert":false,"publishDate":"Do., 31.12.2026, 18:07","areas":[{"description":{"description":"Kanton Basel-Stadt"},"polygons":[{"coordinates":[["47.56385","7.67738"],["47.57118","7.68345"],["47.56562","7.68598"],["47.57150","7.68954"],["47.58092","7.68113"],["47.58736","7.67177"],["47.60078","7.69313"],["47.59204","7.67506"],["47.59697","7.64583"],["47.57944","7.62454"],["47.57779","7.60452"],["47.58483","7.60495"],["47.58988","7.58905"],["47.57566","7.58484"],["47.57741","7.56628"],["47.57262","7.55750"],["47.56456","7.55517"],["47.55715","7.56438"],["47.55230","7.56132"],["47.55279","7.55869"],["47.54425","7.55519"],["47.54529","7.56455"],["47.54207","7.58661"],["47.53950","7.58503"],["47.53751","7.58586"],["47.53251","7.58259"],["47.53089","7.58371"],["47.53120","7.58571"],["47.52937","7.58562"],["47.52801","7.58847"],["47.52069","7.58928"],["47.51983","7.58957"],["47.51972","7.59456"],["47.52947","7.60448"],["47.52955","7.60619"],["47.53489","7.60908"],["47.53630","7.61280"],["47.53894","7.61435"],["47.53926","7.62021"],["47.54231","7.62148"],["47.54964","7.62212"],["47.55351","7.61834"],["47.55870","7.61778"],["47.56140","7.63266"],["47.56111","7.63411"],["47.56243","7.65472"],["47.56385","7.67738"]],"excludes":[]}],"circles":[],"regions":[{"region":"BS"}],"regionType":"one"}],"images":[],"imageTitles":[],"imageDescriptions":[],"eventIconPath":"/content/alertswiss-internet/_jcr_content/alertswissconfig/eventTypeIcons/33_1531226682149/icon.spoolimage.1531226682150/noresize/image.7202.svg","reference":"info@alertswiss.ch,POA-1405046423-1,2026-12-31T18:07:25+01:00"},{"identifier":"POA-1405034856-2","sent":"Do., 31.12.2026, 17:23","title":{"title":"Sehr starker Sturm"},"description":{"description":"Mögliche Auswirkungen: Umstürzen von Bäumen, Abbrechen von grossen Ästen. Wegwehen von fest verankerten grossflächigen Gegenständen sowie von losen Gegenständen. Beschädigungen an Dächern und Gebäuden möglich. Ausfälle der Stromversorgung und Telefonverbindungen durch umgestürzte Bäume."},"nationWide":false,"banner":false,"instructions":[{"text":"Gehen Sie nicht in den Wald."},{"text":"Sichern Sie bewegliche Gegenstände im Freien (z.B. Blumentöpfe, Gartenmöbel, Fahrräder).","imageUrl":"/content/alertswiss-internet/de/_jcr_content/i18nGeneral/pictograms/125_1531992355824/image.spoolimage.1531992355832/noresize/image.6331.gif"},{"text":"Meiden Sie offenes Gelände, Bäume, Türme, Masten und achten Sie auf herumfliegende Gegenstände.","imageUrl":"/content/alertswiss-internet/de/_jcr_content/i18nGeneral/pictograms/126_1531992371785/image.spoolimage.1531992371787/noresize/image.6332.gif"}],"sender":"info@alertswiss.ch","publisherName":"Kanton Solothurn","link":"https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/gefahren.html#tab=severe-weather-map&weather-tab=all","links":[{"href":"https://www.meteoschweiz.admin.ch/service-und-publikationen/applikationen/gefahren.html#tab=severe-weather-map&weather-tab=all","text":"Meteo Schweiz"}],"contact":{"contact":"Allgemeiner Notruf: <a href=\"tel:112\">112</a>"},"event":"Sturm","allClear":false,"severity":"moderate","testAlert":false,"technicalTestAlert":false,"publishDate":"Do., 31.12.2026, 17:23","areas":[{"description":{"description":"Gefahrenstufe 3: Region Bucheggberg / Wasseramt / Olten / Gösgen\nGefahrenstufe 4: Region Solothurn / Lebern / Thal / Dorneck / Thierstein\nGültigkeit Fr. 01.01.27, 12:00 Uhr bis Sa. 02.01.27, 00:00 Uhr"},"polygons":[{"coordinates":[["47.16197","7.69451"],["47.16411","7.69240"],["47.16538","7.68774"],["47.16669","7.68857"],["47.16619","7.68457"],["47.16498","7.68500"],["47.16232","7.68136"],["47.16308","7.67954"],["47.15462","7.67440"],["47.15355","7.67586"],["47.15474","7.68162"],["47.15287","7.69009"],["47.15850","7.69399"],["47.15777","7.69612"],["47.16122","7.69969"],["47.16197","7.69451"]],"excludes":[]},{"coordinates":[["47.24027","7.41539"],["47.24089","7.41196"],["47.23517","7.40243"],["47.22731","7.37654"],["47.21973","7.36146"],["47.22092","7.35516"],["47.21751","7.34043"],["47.20726","7.34473"],["47.20727","7.34673"],["47.19153","7.35441"],["47.19396","7.36569"],["47.19084","7.36781"],["47.18864","7.37487"],["47.18390","7.38119"],["47.16634","7.39200"],["47.16520","7.38239"],["47.16142","7.38252"],["47.15974","7.38541"],["47.16036","7.39307"],["47.16295","7.40112"],["47.16216","7.41022"],["47.16530","7.41589"],["47.17123","7.41865"],["47.17580","7.43162"],["47.18115","7.43092"],["47.18383","7.43184"],["47.18536","7.43606"],["47.18066","7.44168"],["47.18252","7.44818"],["47.18515","7.44972"],["47.18976","7.44913"],["47.18886","7.45731"],["47.19137","7.47535"],["47.18809","7.47664"],["47.18557","7.47270"],["47.18294","7.47517"],["47.18126","7.47091"],["47.17947","7.47523"],["47.17658","7.47685"],["47.17742","7.47856"],["47.17168","7.48056"],["47.17372","7.48626"],["47.17091","7.49367"],["47.17158","7.49558"],["47.17011","7.49704"],["47.16578","7.49023"],["47.16328","7.49273"],["47.15816","7.48209"],["47.15532","7.47984"],["47.15139","7.46788"],["47.15633","7.45462"],["47.15565","7.44969"],["47.15042","7.44006"],["47.14602","7.44098"],["47.14402","7.43959"],["47.14104","7.42671"],["47.13875","7.42648"],["47.13588","7.42177"],["47.13130","7.42645"],["47.13166","7.42964"],["47.12914","7.43128"],["47.13127","7.43537"],["47.12882","7.43580"],["47.12756","7.43279"],["47.12615","7.43325"],["47.12374","7.44019"],["47.12265","7.43719"],["47.12373","7.42813"],["47.11834","7.40559"],["47.11762","7.40364"],["47.12184","7.39507"],["47.11957","7.38995"],["47.12595","7.38671"],["47.12321","7.38296"],["47.12424","7.37910"],["47.12183","7.37389"],["47.12255","7.37139"],["47.12097","7.37044"],["47.11728","7.37196"],["47.11621","7.36946"],["47.10627","7.37916"],["47.09889","7.38229"],["47.09576","7.38197"],["47.09513","7.38942"],["47.09259","7.39008"],["47.09651","7.41167"],["47.09771","7.41423"],["47.10033","7.41960"],["47.09755","7.42321"],["47.10039","7.43341"],["47.09408","7.43721"],["47.09364","7.43499"],["47.09177","7.43575"],["47.09122","7.43367"],["47.08919","7.43448"],["47.08888","7.43325"],["47.08145","7.43508"],["47.07439","7.44068"],["47.07449","7.44318"],["47.07600","7.45395"],["47.07483","7.45440"],["47.07822","7.45938"],["47.07889","7.46639"],["47.08749","7.47492"],["47.09592","7.46667"],["47.10341","7.46176"],["47.10379","7.46300"],["47.10820","7.46114"],["47.11216","7.47487"],["47.11350","7.47969"],["47.11705","7.49210"],["47.12143","7.49821"],["47.12292","7.50449"],["47.12839","7.51224"],["47.13548","7.51476"],["47.14287","7.52308"],["47.14690","7.52419"],["47.14883","7.52943"],["47.15068","7.52932"],["47.15398","7.52617"],["47.15397","7.52420"],["47.15858","7.52187"],["47.15995","7.52042"],["47.16081","7.52300"],["47.16438","7.53437"],["47.16246","7.53532"],["47.16318","7.53889"],["47.16361","7.54074"],["47.16047","7.54507"],["47.16808","7.55857"],["47.16778","7.56453"],["47.16428","7.56515"],["47.16257","7.56904"],["47.16445","7.57490"],["47.15935","7.58161"],["47.15572","7.58125"],["47.15601","7.58259"],["47.14755","7.58613"],["47.15113","7.58846"],["47.15135","7.58948"],["47.15266","7.59278"],["47.15165","7.59798"],["47.15274","7.60479"],["47.15459","7.61467"],["47.15644","7.61563"],["47.15436","7.61914"],["47.15300","7.62206"],["47.15259","7.62892"],["47.15382","7.63148"],["47.15218","7.63565"],["47.15370","7.64012"],["47.15158","7.64083"],["47.14907","7.64487"],["47.15125","7.65204"],["47.15246","7.65297"],["47.15728","7.65074"],["47.16082","7.65350"],["47.16152","7.65168"],["47.16246","7.65288"],["47.16835","7.66003"],["47.16824","7.67270"],["47.17218","7.67349"],["47.18280","7.67790"],["47.18460","7.67107"],["47.19092","7.67463"],["47.19310","7.67131"],["47.19505","7.67168"],["47.19404","7.66915"],["47.19606","7.66853"],["47.19873","7.66291"],["47.20101","7.66240"],["47.20176","7.64749"],["47.20666","7.65123"],["47.20993","7.64918"],["47.21107","7.64845"],["47.21473","7.64598"],["47.21876","7.64841"],["47.22363","7.63865"],["47.22571","7.64365"],["47.22959","7.64051"],["47.22718","7.63547"],["47.22863","7.63403"],["47.22660","7.63091"],["47.22828","7.62948"],["47.22640","7.62610"],["47.23007","7.62307"],["47.22930","7.62110"],["47.22921","7.61890"],["47.23362","7.61595"],["47.23954","7.60928"],["47.23911","7.60639"],["47.24284","7.60436"],["47.24227","7.60216"],["47.24503","7.59723"],["47.24567","7.59602"],["47.25075","7.59702"],["47.25415","7.59778"],["47.26370","7.59444"],["47.26622","7.59363"],["47.27212","7.58440"],["47.27634","7.58005"],["47.28047","7.60686"],["47.28098","7.61299"],["47.28179","7.62733"],["47.28218","7.64861"],["47.28296","7.65179"],["47.28722","7.66050"],["47.28911","7.67683"],["47.29393","7.68491"],["47.29041","7.68855"],["47.28661","7.70089"],["47.28037","7.70581"],["47.28127","7.70675"],["47.27940","7.70900"],["47.27840","7.70822"],["47.27674","7.71078"],["47.27562","7.70946"],["47.27405","7.71207"],["47.27690","7.71501"],["47.26960","7.72483"],["47.26629","7.72478"],["47.25919","7.73267"],["47.25995","7.73829"],["47.25720","7.74406"],["47.25896","7.75047"],["47.25809","7.75693"],["47.26328","7.76161"],["47.26670","7.76482"],["47.26743","7.77436"],["47.26134","7.77587"],["47.25629","7.78506"],["47.26807","7.80183"],["47.26798","7.80473"],["47.26437","7.80629"],["47.26156","7.81420"],["47.26547","7.82491"],["47.26689","7.82809"],["47.26823","7.83302"],["47.27442","7.84093"],["47.28888","7.84933"],["47.29016","7.85070"],["47.30698","7.86187"],["47.31171","7.87397"],["47.31140","7.88060"],["47.31096","7.88531"],["47.31623","7.89220"],["47.32041","7.89858"],["47.32315","7.89585"],["47.32764","7.89682"],["47.33947","7.90711"],["47.34157","7.90698"],["47.34174","7.91038"],["47.33973","7.91037"],["47.33660","7.91588"],["47.33538","7.91821"],["47.33398","7.91928"],["47.33309","7.93126"],["47.33237","7.93894"],["47.33264","7.94789"],["47.31769","7.94834"],["47.32069","7.96370"],["47.32256","7.97633"],["47.32630","7.97530"],["47.33013","7.98445"],["47.32841","7.98542"],["47.33254","7.99171"],["47.33475","8.00103"],["47.33940","8.00737"],["47.34535","8.00400"],["47.34981","8.01191"],["47.35410","8.01299"],["47.35688","8.01046"],["47.36412","8.01888"],["47.36423","8.01972"],["47.36488","8.02277"],["47.36768","8.02408"],["47.36870","8.02652"],["47.37129","8.02673"],["47.38309","8.03088"],["47.39316","8.02744"],["47.39562","8.02656"],["47.39580","8.02035"],["47.39377","8.01989"],["47.39513","8.01046"],["47.40044","8.01018"],["47.40711","8.00720"],["47.41124","7.99100"],["47.41414","7.98955"],["47.41363","7.98209"],["47.41946","7.97414"],["47.41894","7.97217"],["47.42255","7.96273"],["47.42828","7.98261"],["47.42827","7.98381"],["47.42287","7.98420"],["47.42275","7.98563"],["47.42836","7.98719"],["47.44632","7.98188"],["47.44893","7.98062"],["47.45201","7.97493"],["47.45418","7.97658"],["47.45966","7.97399"],["47.46310","7.96806"],["47.45842","7.96064"],["47.45557","7.96040"],["47.45524","7.95686"],["47.45133","7.95783"],["47.44541","7.94754"],["47.44323","7.94676"],["47.43282","7.95190"],["47.43175","7.94996"],["47.42194","7.96172"],["47.41892","7.95684"],["47.41719","7.95402"],["47.41668","7.95594"],["47.41556","7.95502"],["47.41624","7.94842"],["47.41409","7.94062"],["47.41173","7.93497"],["47.40802","7.93674"],["47.40202","7.92416"],["47.40238","7.92100"],["47.39843","7.90971"],["47.40245","7.90378"],["47.40084","7.90082"],["47.40725","7.88851"],["47.40610","7.88325"],["47.40120","7.88337"],["47.40175","7.87962"],["47.39763","7.87523"],["47.39549","7.86915"],["47.39137","7.87187"],["47.39036","7.87683"],["47.38812","7.87942"],["47.38358","7.87889"],["47.38454","7.87614"],["47.38137","7.86850"],["47.38203","7.86272"],["47.37410","7.83966"],["47.37272","7.83705"],["47.36749","7.83364"],["47.36518","7.83058"],["47.36328","7.82213"],["47.36239","7.80624"],["47.36114","7.80209"],["47.35592","7.79770"],["47.34969","7.79500"],["47.33963","7.79345"],["47.33877","7.79360"],["47.33769","7.78800"],["47.33744","7.78526"],["47.33902","7.78504"],["47.33961","7.78213"],["47.33891","7.76916"],["47.34161","7.76914"],["47.34285","7.76637"],["47.34437","7.75149"],["47.34960","7.74298"],["47.35778","7.73416"],["47.36692","7.72892"],["47.36880","7.72794"],["47.37233","7.70036"],["47.37126","7.68758"],["47.36727","7.64421"],["47.37839","7.64192"],["47.38054","7.64174"],["47.38067","7.63561"],["47.38269","7.63319"],["47.38536","7.63331"],["47.38615","7.63713"],["47.41008","7.63271"],["47.40977","7.66349"],["47.41473","7.67456"],["47.41673","7.67962"],["47.42849","7.68483"],["47.43599","7.68601"],["47.43883","7.68262"],["47.44791","7.68485"],["47.45290","7.69081"],["47.45562","7.69853"],["47.46218","7.69997"],["47.46925","7.71006"],["47.47616","7.70517"],["47.48059","7.69975"],["47.48545","7.66988"],["47.48671","7.66836"],["47.49153","7.66541"],["47.49683","7.66603"],["47.49538","7.65946"],["47.49609","7.65338"],["47.49459","7.65066"],["47.49182","7.64941"],["47.49015","7.65542"],["47.48838","7.65140"],["47.48682","7.65518"],["47.48447","7.64832"],["47.48512","7.64475"],["47.48265","7.64099"],["47.48442","7.62927"],["47.48885","7.61666"],["47.48947","7.60638"],["47.48906","7.60642"],["47.48791","7.60671"],["47.48268","7.60826"],["47.48047","7.60596"],["47.47561","7.60607"],["47.4
+[… gekürzt …]
 ```
 
 ## flims-bahn-chur – trainradar24 Abfahrten Chur
 
 Adresse: https://trainradar24.eu/de-ch/bahnhoefe/chur/  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 3705 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 3389 Zeichen)
 
 ```text
 Chur — SBB-Abfahrten, Verspätungen & Fahrplan | Trainradar24
@@ -293,110 +295,78 @@ Chur
 SBB und weitere Bahnen
 Chur — Abfahrten & Verspätungen
 Die nächsten Züge ab Chur mit Verspätungen in Echtzeit.
-Aktualisiert: 31. Dez. 2026, 08:11 UTC+01:00
+Aktualisiert: 1. Jan. 2027, 03:11 UTC+01:00
 Nächste Abfahrten — Chur
 Abfahrt Zug Ziel Gleis Status
-08:08
-abgefahren
-Rhätische Bahn
-1505
-Rhäzüns
-—
-pünktlich
-08:08
-abgefahren
-Schweizerische Bundesbahnen SBB
-562
-Zürich HB
-—
-+1 min
-08:11
+02:54
 abgefahren
 Schweizerische Südostbahn (sob)
-2362
+1442
+Zürich HB
+—
++8 min
+04:11
+Schweizerische Südostbahn (sob)
+2354
 Bern
 —
 pünktlich
-08:17
-Rhätische Bahn
-951
-Tirano
-—
-pünktlich
-08:23
-Rhätische Bahn
-1538
-Schiers
-—
-pünktlich
-08:25
-Rhätische Bahn
-1723
-Ilanz
-—
-pünktlich
-08:28
-Rhätische Bahn
-1123
-Thusis
-—
-pünktlich
-08:31
-THURBO
-12230
-Sargans
-—
-pünktlich
-08:37
-Rhätische Bahn
-1423
-Arosa
-—
-pünktlich
-08:38
-Schweizerische Bundesbahnen SBB
-108
-Basel Bad Bf
-—
-+1 min
-08:38
-Rhätische Bahn
-1541
-Thusis
-—
-—
-08:38
-SBB
-ICE
-Basel Sbb
-—
-—
-08:42
+05:11
 Schweizerische Südostbahn (sob)
-2212
+2356
+Bern
+—
+pünktlich
+05:42
+Schweizerische Südostbahn (sob)
+2206
 St. Gallen
 —
-pünktlich
-08:53
-Rhätische Bahn
-1506
-Schiers
 —
-—
-08:55
+05:50
 Rhätische Bahn
-1725
-Disentis/Mustér
+1574
+Landquart
 —
 pünktlich
+06:00
+Rhätische Bahn
+1415
+Arosa
+—
+—
+06:01
+THURBO
+12220
+Sargans
+—
+—
+06:08
+Rhätische Bahn
+1577
+Rhäzüns
+—
+—
+06:08
+Schweizerische Bundesbahnen SBB
+558
+Zürich HB
+—
+—
+06:11
+Schweizerische Südostbahn (sob)
+2358
+Bern
+—
+—
 Fahrplan- und Echtzeitdaten: opentransportdata.swiss.
 Züge live auf der Karte verfolgen
 Live-Zugkarte und Verspätungen an jedem Bahnhof — kostenlos.
 © GoodRJ · CC BY-SA 3.0 · Wikimedia Commons
-Die Tafel zeigt die nächsten 48 Abfahrten ab Chur in Richtung 14 verschiedener Ziele — darunter Schiers, Disentis/Mustér und St. Moritz. Die Zeiten stammen aus dem Fahrplan des Betreibers und stimmen daher mit den Anzeigen im Bahnhof überein.
+Die Tafel zeigt die nächsten 10 Abfahrten ab Chur in Richtung 7 verschiedener Ziele — darunter Zürich HB, Bern und St. Gallen. Die Zeiten stammen aus dem Fahrplan des Betreibers und stimmen daher mit den Anzeigen im Bahnhof überein.
 Wohin Züge von diesem Bahnhof fahren
 Direkte Ziele ab Chur in der aktuellen Abfahrtstafel:
-Schiers Disentis/Mustér St. Moritz Sargans Arosa Rhäzüns Zürich HB Bern Tirano Ilanz Thusis Basel Bad Bf Basel Sbb St. Gallen
+Zürich HB Bern St. Gallen Landquart Arosa Sargans Rhäzüns
 Über diese Seite
 Die Abfahrten für Chur stammen aus opentransportdata.swiss. Die Tafel übernimmt die vom Betreiber gemeldete Verspätung: Ein als pünktlich markierter Zug war es am letzten Meldepunkt, nicht zwingend auf der restlichen Strecke. Die App zeigt dieselben Züge auf einer Live-Karte in Bewegung — das kann eine statische Seite nicht leisten.
 Die Seite selbst wird etwa halbstündlich neu gebaut; öffne sie erneut, statt dich auf einen seit dem Morgen offenen Tab zu verlassen.
@@ -422,7 +392,7 @@ About & contact
 ## siegburg-warnung-rsk – warnung.bund.de Dashboard Rhein-Sieg-Kreis
 
 Adresse: https://warnung.bund.de/api31/dashboard/053820000000.json  
-Abgerufen: 2026-12-31 08:30 UTC  
+Abgerufen: 2027-01-01 04:30 UTC  
 Status: OK (HTTP 200, 2 Zeichen)
 
 ```text
@@ -432,7 +402,7 @@ Status: OK (HTTP 200, 2 Zeichen)
 ## siegburg-warnung-bonn – warnung.bund.de Dashboard Bonn
 
 Adresse: https://warnung.bund.de/api31/dashboard/053140000000.json  
-Abgerufen: 2026-12-31 08:30 UTC  
+Abgerufen: 2027-01-01 04:30 UTC  
 Status: OK (HTTP 200, 2 Zeichen)
 
 ```text
@@ -442,66 +412,68 @@ Status: OK (HTTP 200, 2 Zeichen)
 ## cgn-metar – METAR Köln/Bonn EDDK (letzte 3 h)
 
 Adresse: https://aviationweather.gov/api/data/metar?ids=EDDK&format=raw&hours=3  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 528 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 456 Zeichen)
 
 ```text
-METAR EDDK 310820Z AUTO 25010KT 9999 -RA FEW017 BKN029 OVC037 05/03 Q0996 RESHRA TEMPO RA
-METAR EDDK 310750Z AUTO 18007KT 160V240 9999 -SHRA BKN026 BKN033 FEW///TCU 06/04 Q0995 TEMPO 24010KT SHRA BKN020TCU
-METAR EDDK 310720Z AUTO 18007KT 9999 BKN029 OVC034 06/03 Q0996 TEMPO 24010KT SHRA BKN020TCU
-METAR EDDK 310650Z AUTO 17007KT 9999 BKN035 06/03 Q0996 TEMPO 23010KT SHRA BKN020TCU
-METAR EDDK 310620Z AUTO 17008KT 130V190 9999 BKN031 BKN041 06/04 Q0996 NOSIG
-METAR EDDK 310550Z AUTO 16009KT 9999 BKN031 BKN037 06/04 Q0996 NOSIG
+METAR EDDK 010420Z AUTO 21010KT 9999 BKN026 BKN037 OVC048 05/01 Q0999 NOSIG
+METAR EDDK 010350Z AUTO 22010KT 9999 BKN026 BKN031 OVC046 05/01 Q1000 NOSIG
+METAR EDDK 010320Z AUTO 22011KT 9999 SCT027 BKN041 05/01 Q0999 NOSIG
+METAR EDDK 010250Z AUTO 22011KT 9999 BKN025 BKN036 OVC049 05/02 Q1000 NOSIG
+METAR EDDK 010220Z AUTO 23010KT 9999 BKN024 BKN033 OVC042 06/02 Q1000 NOSIG
+METAR EDDK 010150Z AUTO 24011G23KT 200V270 9999 -RA BKN024 06/02 Q1000 RESHRA NOSIG
 ```
 
 ## cgn-taf – TAF Köln/Bonn EDDK
 
 Adresse: https://aviationweather.gov/api/data/taf?ids=EDDK&format=raw  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 287 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 367 Zeichen)
 
 ```text
-TAF EDDK 310500Z 3106/0112 18007KT 9999 BKN030 
-  PROB40 
-  TEMPO 3106/3111 SHRA BKN020TCU 
-  BECMG 3109/3112 23013KT 
-  TEMPO 3112/3120 23015G25KT 
-  TEMPO 3115/0101 4000 SHRAGS BKN020CB 
+TAF EDDK 312300Z 0100/0206 23010KT 9999 BKN030 
   PROB30 
-  TEMPO 3115/3120 23020G30KT TSGS 
-  BECMG 3121/3124 21008KT 
-  BECMG 0109/0112 16013KT
+  TEMPO 0100/0104 23015G25KT 4000 SHRAGS BKN020CB 
+  BECMG 0106/0109 16008KT 
+  BECMG 0109/0112 14013KT 
+  TEMPO 0112/0116 14015G25KT 
+  PROB30 
+  TEMPO 0112/0115 14020G30KT 
+  TEMPO 0112/0201 4000 RA BR 
+  BECMG 0117/0120 28010KT BKN007 
+  TEMPO 0122/0202 29015G25KT 
+  TEMPO 0201/0206 3000 SHRASN BKN004TCU
 ```
 
 ## noaa-skalen – NOAA SWPC Skalen G/S/R
 
 Adresse: https://services.swpc.noaa.gov/products/noaa-scales.json  
-Abgerufen: 2026-12-31 08:30 UTC  
+Abgerufen: 2027-01-01 04:30 UTC  
 Status: OK (HTTP 200, 968 Zeichen)
 
 ```text
-{"0":{"DateStamp":"2026-12-31","TimeStamp":"08:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}},"1":{"DateStamp":"2026-12-31","TimeStamp":"08:28:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"2":{"DateStamp":"2027-01-01","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"1","Text":"minor"}},"3":{"DateStamp":"2027-01-02","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"-1":{"DateStamp":"2026-12-30","TimeStamp":"08:28:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}}}
+{"0":{"DateStamp":"2027-01-01","TimeStamp":"04:29:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}},"1":{"DateStamp":"2027-01-01","TimeStamp":"04:29:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"1","Text":"minor"}},"2":{"DateStamp":"2027-01-02","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"3":{"DateStamp":"2027-01-03","TimeStamp":"00:00:00","R":{"Scale":null,"Text":null,"MinorProb":"5","MajorProb":"1"},"S":{"Scale":null,"Text":null,"Prob":"1"},"G":{"Scale":"0","Text":"none"}},"-1":{"DateStamp":"2026-12-31","TimeStamp":"04:29:00","R":{"Scale":"0","Text":"none","MinorProb":null,"MajorProb":null},"S":{"Scale":"0","Text":"none","Prob":null},"G":{"Scale":"0","Text":"none"}}}
 ```
 
 ## noaa-kp – NOAA planetarer Kp-Index (letzte Werte)
 
 Adresse: https://services.swpc.noaa.gov/json/planetary_k_index_1m.json  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 27722 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 27826 Zeichen)
 
 ```text
 [… Anfang gekürzt …]
-x":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:07:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:08:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:09:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:10:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:11:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:12:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:13:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:14:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:15:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:16:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:17:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:18:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:19:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:20:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:21:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:22:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:23:00","kp_index":2,"estimated_kp":2.0,"kp":"2Z"},{"time_tag":"2026-12-31T08:24:00","kp_index":2,"estimated_kp":1.67,"kp":"2M"},{"time_tag":"2026-12-31T08:25:00","kp_index":1,"estimated_kp":1.33,"kp":"1P"}]
+":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:09:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:10:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:11:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:12:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:13:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:14:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:15:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:16:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:17:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:18:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:19:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:20:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:21:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:22:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:23:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:24:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:25:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:26:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"},{"time_tag":"2027-01-01T04:27:00","kp_index":2,"estimated_kp":2.33,"kp":"2P"}]
 ```
 
 ## flims-siri-sx – SIRI-SX ungeplante Ereignisse (PostAuto, RhB, Ortsbezug Flims-Chur-Ilanz)
 
 Adresse: https://api.opentransportdata.swiss/la/siri-sx-unplanned  
-Abgerufen: 2026-12-31 08:30 UTC  
-Status: OK (HTTP 200, 5618 Zeichen)
+Abgerufen: 2027-01-01 04:30 UTC  
+Status: OK (HTTP 200, 3582 Zeichen)
 
 ```text
-SIRI-SX ungeplant. Stand der Antwort (UTC): 2026-12-31T08:29:42.7664Z. Meldungen im Feed gesamt: 18. Ausgewaehlt (PostAuto, RhB oder Ortsbezug Flims/Chur/Ilanz): 9.
+SIRI-SX ungeplant. Stand der Antwort (UTC): 2027-01-01T04:29:32.714704Z. Meldungen im Feed gesamt: 17. Ausgewaehlt (PostAuto, RhB oder Ortsbezug Flims/Chur/Ilanz): 5.
 
 - Nummer: ch:1:sstid:100602:prod:6afac630b9d82106d0f3f2c7
   Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
@@ -567,49 +539,4 @@ SIRI-SX ungeplant. Stand der Antwort (UTC): 2026-12-31T08:29:42.7664Z. Meldungen
   Grund: Grund: Veranstaltung
   Grund: Grund ist eine Veranstaltung
   Grund: Der Grund dafür ist eine Veranstaltung.
-
-- Nummer: ch:1:sstid:100602:prod:6b360a042ab79c06b9456b38
-  Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
-  Status: closing, Ursache: accident, Prioritaet: 3
-  Gueltig: 2026-12-31T09:15:00+01:00 bis 2026-12-31T09:28:00+01:00
-  Linien: 342
-  Halte: 
-  Titel: Aufgehoben: Einschränkung Linie 342 Richtung Uezwil, Waage
-  Titel: Aufgehoben: Einschränkung Linie 342 Richtung Uezwil, Waage [Bus]
-  Titel: Die Einschränkung des Busverkehrs der Linie 342 Richtung Uezwil, Waage ist aufgehoben.
-
-- Nummer: ch:1:sstid:100602:prod:6b360a5a2ab79c06b9456b3c
-  Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
-  Status: published, Ursache: accident, Prioritaet: 3
-  Gueltig: 2026-12-31T09:29:00+01:00 bis 2026-12-31T09:43:00+01:00
-  Linien: 342
-  Halte: 
-  Titel: Kursausfall: Linie 342 Richtung Wohlen AG, Bahnhof Abfahrt um 09:29 ab Uezwil, Waage
-  Titel: Der Kurs der Linie 342 Richtung Wohlen AG, Bahnhof, Abfahrt 09:29 von Uezwil, Waage nach Wohlen AG, Bahnhof fällt aus.
-  Grund: Grund: Unfall
-  Grund: Grund ist ein Unfall
-  Grund: Der Grund dafür ist ein Unfall.
-
-- Nummer: ch:1:sstid:100602:prod:6b360bdb2ab79c06b9456b46
-  Teilnehmer/Quelle: pag-out-sx_prod / PostAuto AG
-  Status: published, Ursache: poorWeather, Prioritaet: 3
-  Gueltig: 2026-12-31T09:00:00+01:00 bis 2026-12-31T10:00:00+01:00
-  Linien: 448
-  Halte: 
-  Titel: Unregelmässiger Betrieb Linie 448
-  Titel: Unregelmässiger Betrieb Linie 448 [Bus]
-  Titel: Unregelmässiger Busverkehr der Linie 448.
-  Grund: Grund: Starker Schneefall
-  Grund: Grund ist starker Schneefall
-  Grund: Der Grund dafür ist starker Schneefall.
-
-- Nummer: ch:1:sstid:100053:6b360fa2abdf5000072bb53c:
-  Teilnehmer/Quelle: rhb_prod / RHB
-  Status: closing, Ursache: technicalProblem, Prioritaet: 3
-  Gueltig: 2026-12-31T08:49:00+01:00 bis 2026-12-31T09:28:00+01:00
-  Linien: 
-  Halte: Küblis
-  Titel: Aufgehoben: Einschränkung Schiers-Küblis
-  Titel: Aufgehoben: Einschränkung zwischen Schiers und Küblis [Bahn]
-  Titel: Die Einschränkung des Bahnverkehrs zwischen Schiers und Küblis ist aufgehoben.
 ```
