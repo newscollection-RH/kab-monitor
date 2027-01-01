@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-01 03:45 CET
-Mails in diesem Lauf: 48 gelesen, 46 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-01 04:45 CET
+Mails in diesem Lauf: 51 gelesen, 49 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,28 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (37)
+## Tiefbauamt Graubünden – Strassenzustand (40)
+
+### 2027-01-01 03:50 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Lukmanierstrasse:
+> Schneebedeckt zwischen Disentis/Mustér und Campra (TI).
+
+### 2027-01-01 03:49 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Oberalpstrasse:
+> Schneebedeckt zwischen Abzw. Tavanasa und Tschamut.
+
+### 2027-01-01 03:48 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-01
+
+> Oberalpstrasse:
+> Schneebedeckt zwischen Abzw. Tavanasa und Disentis/Mustér.
 
 ### 2027-01-01 03:27 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
