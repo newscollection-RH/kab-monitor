@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-02 09:45 CET
-Mails in diesem Lauf: 68 gelesen, 66 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-02 10:45 CET
+Mails in diesem Lauf: 71 gelesen, 69 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,28 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (57)
+## Tiefbauamt Graubünden – Strassenzustand (60)
+
+### 2027-01-02 09:58 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> N13 Schwerverkehr:
+> Rückhaltemassnahmen aufgehoben.
+
+### 2027-01-02 09:56 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Schanfiggerstrasse:
+> Schneebedeckt zwischen Langwies und Arosa.
+
+### 2027-01-02 09:56 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Nationalstrasse N13:
+> Normal befahrbar zwischen Kantonsgrenze GR/TI San Vittore und Kantonsgrenze GR/SG Bad Ragaz.
 
 ### 2027-01-02 09:39 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
