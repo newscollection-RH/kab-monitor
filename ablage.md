@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-02 02:45 CET
-Mails in diesem Lauf: 60 gelesen, 58 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-02 03:45 CET
+Mails in diesem Lauf: 63 gelesen, 61 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,29 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (49)
+## Tiefbauamt Graubünden – Strassenzustand (52)
+
+### 2027-01-02 03:32 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Julierstrasse:
+> Schneebedeckt zwischen Chur Kreisel Sommerau und Tiefencastel.
+
+### 2027-01-02 03:21 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Schanfiggerstrasse:
+> Schneekettenobligatorium zwischen Langwies und Arosa. 4x4 Fahrzeuge ausgenommen.
+> Schneebedeckt zwischen Castiel und Langwies.
+
+### 2027-01-02 03:03 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Nationalstrasse N13:
+> Schneebedeckt zwischen Einfahrt San Bernardino Tunnel Nord und Ausfahrt Medels.
 
 ### 2027-01-02 02:10 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
