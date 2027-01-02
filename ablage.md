@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-02 08:45 CET
-Mails in diesem Lauf: 66 gelesen, 64 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-02 09:45 CET
+Mails in diesem Lauf: 68 gelesen, 66 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,21 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (55)
+## Tiefbauamt Graubünden – Strassenzustand (57)
+
+### 2027-01-02 09:39 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> N29 Julierstrasse:
+> Schneebedeckt zwischen Bivio und Silvaplana.
+
+### 2027-01-02 09:00 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Nationalstrasse N28:
+> Normal befahrbar zwischen Landquart Kreisel Tardis und Anschluss Vereina.
 
 ### 2027-01-02 07:49 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
