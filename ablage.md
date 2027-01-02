@@ -1,7 +1,7 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-02 10:45 CET
-Mails in diesem Lauf: 71 gelesen, 69 zugeordnet, 2 nicht zugeordnet
+Skript zuletzt gelaufen: 2027-01-02 11:45 CET
+Mails in diesem Lauf: 72 gelesen, 70 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 ## Kantonsamtsblatt Graubünden (Such-Abos) (3)
@@ -87,7 +87,14 @@ Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
 > Öffentliche Auflage vom 11. Dezember 2026 bis 31. Dezember 2026
 
-## Tiefbauamt Graubünden – Strassenzustand (60)
+## Tiefbauamt Graubünden – Strassenzustand (61)
+
+### 2027-01-02 11:20 – Strassenzustand Kanton Graubünden
+- Abo: Strassenzustand
+- Erfasst: 2027-01-02
+
+> Julierstrasse:
+> Schneebedeckt zwischen Malix und Tiefencastel.
 
 ### 2027-01-02 09:58 – Strassenzustand Kanton Graubünden
 - Abo: Strassenzustand
