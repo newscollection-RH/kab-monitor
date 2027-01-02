@@ -1,6 +1,6 @@
 # Amtliche Meldungen – Ablage für automatische Auswertung
 
-Skript zuletzt gelaufen: 2027-01-02 11:45 CET
+Skript zuletzt gelaufen: 2027-01-02 12:45 CET
 Mails in diesem Lauf: 72 gelesen, 70 zugeordnet, 2 nicht zugeordnet
 Aufbewahrung: 60 Tage. Inhalt: ausschliesslich amtliche Veröffentlichungen.
 
